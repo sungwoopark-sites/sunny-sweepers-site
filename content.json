@@ -1,0 +1,21 @@
+{
+  "business_name": "Sunny Sweepers",
+  "phone": "(714) 930-2119",
+  "email": "support@sunnysweepers.com",
+  "location": "Huntington Beach, CA",
+  "instagram": "@sunnysweepers",
+  "services": [
+    "Basic House Cleaning",
+    "Deep House Cleaning",
+    "Move-In / Move-Out Cleaning",
+    "Routine Cleaning",
+    "Commercial Cleaning",
+    "Post-Construction Cleaning",
+    "Vacation Rental Cleaning",
+    "Eco-Friendly Cleaning Options"
+  ],
+  "service_area": "Orange County, CA - from Huntington Beach to Laguna Hills and beyond",
+  "about_text": "Sunny Sweepers is a family-owned residential and commercial cleaning company fully licensed and insured. All providers are background-checked, insured, and highly specialized in professional cleaning with years of experience. Sunny Sweepers provides all cleaning supplies, products, and equipment needed.",
+  "scraping_notes": "IMPORTANT: Original site (sunnysweepers.com) was dead at time of lead capture. Site now appears to be live but all access (WebFetch, curl) returns 429 or Vercel security checkpoint HTML. No images could be downloaded from the original site or current site. Instagram (@sunnysweepers) also not scrapable. QA should verify images once site is accessible.",
+  "images_downloaded": []
+}
