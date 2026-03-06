@@ -8,7 +8,7 @@
   --teal: #0d9488;
   --dark-teal: #0f766e;
   --light-bg: #f9fafb;
-  --gray: #6b7280;
+  --gray: #4b5563;
   --dark: #111827;
   --white: #ffffff;
   --radius: 12px;
@@ -237,7 +237,7 @@ h3 { font-size: 1.1rem; font-weight: 700; }
 
 /* ===== TRUST BAR ===== */
 .trust-bar {
-  background: var(--teal);
+  background: var(--dark-teal);
   padding: 2rem 0;
 }
 .trust-grid {
@@ -258,7 +258,7 @@ h3 { font-size: 1.1rem; font-weight: 700; }
   font-size: 0.9rem;
   font-weight: 800;
 }
-.trust-item p { font-size: 0.8rem; color: rgba(255,255,255,0.8); margin: 0; }
+.trust-item p { font-size: 0.8rem; color: var(--white); margin: 0; }
 
 /* ===== SERVICES ===== */
 .services { padding: 5rem 0; background: var(--light-bg); }
